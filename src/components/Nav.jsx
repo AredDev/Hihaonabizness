@@ -100,7 +100,7 @@ const NavBar = () => {
               />
             </button>
 
-            {/* Sous-menu */}
+            {/* Sous-menu Desktop - ✅ ROUTES CORRECTES */}
             {isDropdownOpen && (
               <div className="absolute top-full left-0 mt-2 bg-black border border-gray-800 rounded-lg shadow-lg w-40 py-2 z-50 animate-fadeIn">
                 <Link
@@ -123,10 +123,10 @@ const NavBar = () => {
         </ul>
 
         {/* === Bouton Connexion Desktop === */}
-        <div className="hidden lg:flex items-center space-x-2 bg-white px-4 py-2 rounded-full cursor-pointer hover:bg-gray-200 transition nav-btn">
+        <Link to="/connexion" className="hidden lg:flex items-center space-x-2 bg-white px-4 py-2 rounded-full cursor-pointer hover:bg-gray-200 transition nav-btn">
           <p className="text-black font-medium">Connexion</p>
           <ArrowUpRight className="w-4 h-4 text-black" />
-        </div>
+        </Link>
 
         {/* === Menu Mobile === */}
         <div className="flex items-center gap-4 lg:hidden">
@@ -185,7 +185,7 @@ const NavBar = () => {
             </li>
           ))}
 
-          {/* Dropdown Mobile */}
+          {/* Dropdown Mobile - ✅ ROUTES CORRECTES */}
           <li className="px-6">
             <button
               onClick={() => setIsDropdownOpen(!isDropdownOpen)}
