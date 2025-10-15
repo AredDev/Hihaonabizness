@@ -7,7 +7,7 @@ import img3 from "../assets/images/profile_4.jpg";
 
 const HeroSection = () => {
   return (
-    <section className="bg-white py-10 px-6 sm:px-10 md:px-16 flex justify-center">
+    <section className="bg-white py-10 px-6 sm:px-10 md:px-20 flex justify-center">
       <div className="w-full ">
         {/* Partie texte principale */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-8 md:gap-12 pt-10">
