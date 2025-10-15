@@ -62,7 +62,7 @@ const NavBar = () => {
         isVisible ? "translate-y-0" : "-translate-y-full"
       }`}
     >
-      <nav className="flex justify-between items-center py-4 px-6 md:px-16 text-white relative">
+      <nav className="flex justify-between items-center py-4 px-6 md:px-20 text-white relative">
         {/* === Logo === */}
         <div className="text-2xl md:text-3xl font-bold nav-logo">
           <Link to="/">Starduste</Link>
@@ -123,10 +123,13 @@ const NavBar = () => {
         </ul>
 
         {/* === Bouton Connexion Desktop === */}
-        <Link to="/connexion" className="hidden lg:flex items-center space-x-2 bg-white px-4 py-2 rounded-full cursor-pointer hover:bg-gray-200 transition nav-btn">
+        <div className="nav-btn">
+            <Link to="/connexion" className="hidden lg:flex items-center space-x-2 bg-white px-4 py-2 rounded-full cursor-pointer hover:bg-gray-200 transition">
           <p className="text-black font-medium">Connexion</p>
           <ArrowUpRight className="w-4 h-4 text-black" />
         </Link>
+        </div>
+        
 
         {/* === Menu Mobile === */}
         <div className="flex items-center gap-4 lg:hidden">

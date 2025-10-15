@@ -60,16 +60,16 @@ const InfluencerRegistration = () => {
   };
 
   return (
-    <div className="min-h-screen bg-white flex flex-col items-center justify-center px-4 py-8 mt-10">
-      <div className="w-full max-w-xl bg-[#F9FAFB] p-8 rounded-2xl mt-10">
+    <div className=" bg-white flex flex-col items-center justify-center px-4 py-8 mt-10">
+      <div className="w-[500px] bg-[#F9FAFB] p-4 rounded-2xl mt-10">
         {/* Logo */}
         <div className="text-center mb-8">
-          <h1 className="text-5xl font-bold text-[#4F46E5] mb-2">Starduste</h1>
+          <h1 className="text-4xl font-bold text-[#4F46E5] mb-2">Starduste</h1>
         </div>
 
         {/* Title */}
         <div className="text-center mb-8">
-          <h2 className="text-4xl font-bold text-black mb-4">Inscription influenceur</h2>
+          <h2 className="text-3xl font-bold text-black mb-4">Inscription influenceur</h2>
           <p className="text-gray-600 text-lg">
             {step === 1 && "Complétez votre profils avec vos réseaux tags et description."}
             {step === 2 && "Créez votre compte influenceur avec votre e-mail et mot de passe"}
@@ -88,7 +88,7 @@ const InfluencerRegistration = () => {
               value={formData.username}
               onChange={handleInputChange}
               placeholder="Selena"
-              className="w-full px-6 py-4 border-2 border-gray-300 rounded-xl text-lg focus:outline-none focus:border-[#4F46E5] transition"
+              className="w-full px-6 py-2 border-2 border-gray-300 rounded-xl text-lg focus:outline-none focus:border-[#4F46E5] transition"
             />
 
             <div className="relative">
@@ -98,7 +98,7 @@ const InfluencerRegistration = () => {
                 value={formData.firstName}
                 onChange={handleInputChange}
                 placeholder="Prenom"
-                className="w-full px-6 py-4 pl-12 border-2 border-gray-200 rounded-xl text-lg text-gray-500 focus:outline-none focus:border-[#4F46E5] transition bg-gray-50"
+                className="w-full px-6 py-2 pl-12 border-2 border-gray-200 rounded-xl text-lg text-gray-500 focus:outline-none focus:border-[#4F46E5] transition bg-gray-50"
               />
               <div className="absolute left-4 top-1/2 -translate-y-1/2">
                 <svg className="w-5 h-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
@@ -114,7 +114,7 @@ const InfluencerRegistration = () => {
                 value={formData.tags}
                 onChange={handleInputChange}
                 placeholder="Tags"
-                className="w-full px-6 py-4 pl-12 border-2 border-gray-200 rounded-xl text-lg text-gray-500 focus:outline-none focus:border-[#4F46E5] transition bg-gray-50"
+                className="w-full px-6 py-2 pl-12 border-2 border-gray-200 rounded-xl text-lg text-gray-500 focus:outline-none focus:border-[#4F46E5] transition bg-gray-50"
               />
               <div className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-xl">#</div>
               <div className="absolute right-4 top-1/2 -translate-y-1/2">
@@ -130,7 +130,7 @@ const InfluencerRegistration = () => {
               onChange={handleInputChange}
               placeholder="Description"
               rows="4"
-              className="w-full px-6 py-4 border-2 border-gray-200 rounded-xl text-lg text-gray-500 focus:outline-none focus:border-[#4F46E5] transition bg-gray-50 resize-none"
+              className="w-full px-6  border-2 border-gray-200 rounded-xl text-lg text-gray-500 focus:outline-none focus:border-[#4F46E5] transition bg-gray-50 resize-none"
             />
 
             <button
